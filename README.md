@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Fadil Julianto 👋
+# Hi there, I'm Fadil Julianto 
 
 **Software Engineer** from Indonesia 🇮🇩
 
