@@ -12,17 +12,17 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🔭 Software Engineer focused on building web, mobile, and backend applications.
-- 🌱 Continuously exploring system programming, cloud infrastructure, and modern software architecture.
-- 💻 Experienced across full-stack web development, cross-platform mobile apps, and data/automation scripting.
-- 🌐 Portfolio & personal site: [fadiljulianto.web.id](https://fadiljulianto.web.id)
-- 📫 Reach me at **fadilj0704@gmail.com**
+- Software Engineer focused on building web, mobile, and backend applications.
+- Continuously exploring system programming, cloud infrastructure, and modern software architecture.
+- Experienced across full-stack web development, cross-platform mobile apps, and data/automation scripting.
+- Portfolio & personal site: [fadiljulianto.web.id](https://fadiljulianto.web.id)
+- Reach me at **fadilj0704@gmail.com**
 
 ---
 
-## 🛠️ Languages and Tools
+## Languages and Tools
 
 ### Languages
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -51,7 +51,7 @@
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -62,7 +62,7 @@
 
 ---
 
-## 🔥 GitHub Streak
+## GitHub Streak
 
 <div align="center">
 
