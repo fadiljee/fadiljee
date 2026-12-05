@@ -10,10 +10,6 @@
 
 <br>
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/layers.svg?color=%23FFFFFF"><source media="(prefers-color-scheme: light)" 
-
-<br>
-
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://api.iconify.design/lucide/bar-chart-3.svg?color=%23FFFFFF"><source media="(prefers-color-scheme: light)" srcset="https://api.iconify.design/lucide/bar-chart-3.svg?color=%23000000"><img src="https://api.iconify.design/lucide/bar-chart-3.svg?color=%23888888" width="24" alt="stats"></picture> GitHub Statistics
 
 <div align="center">
