@@ -15,7 +15,7 @@
 <div align="center">
 
 <a href="https://github.com/fadiljee">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=fadiljee&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&include_all_commits=true&count_private=true" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=fadiljee&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&count_private=true" height="150" alt="GitHub Stats" />
 </a>
 <a href="https://github.com/fadiljee">
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=fadiljee&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&langs_count=6" height="150" alt="Top Languages" />
